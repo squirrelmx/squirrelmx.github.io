@@ -1,0 +1,341 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilos.css">
+    <title>Big House</title>
+</head>
+<body>
+    <header>
+        <img id="titulo" src="promp/FullLogo.jpg" alt="Big House">
+        <p class="subtitulo">¿Un banquete hecho para servir de aperito la boca para el siguiente? Hizo la próxima hora de piezas de alta anterior ordenes de otros</p>
+    </header>
+
+    <div class="destacado-centrado">
+        <div class="item-galeria destacado" onclick="abrirModal(0)">
+            <div class="badge">Tradicional</div>
+            <img src="promp/pastel de pollo.jpg" alt="Receta 1">
+            <div class="descripcion">Pastel de pollo cubano</div>
+            <div class="precio-item">Grande $1000 | Mediano $900</div>
+        </div>
+    </div>
+
+    <section class="salsas">
+        <h3>Salsas que manejamos</h3>
+        <div id="salsas-list" class="salsas-list">
+            <!-- Se rellenará dinámicamente -->
+        </div>
+        <div class="salsas-controls">
+            <button id="prevSalsa" class="btn" disabled>Anterior</button>
+            <button id="nextSalsa" class="btn">Siguiente</button>
+        </div>
+    </section>
+
+    <!-- Sección Carnes de Cerdo -->
+    <section class="seccion-carnes">
+        <h3>Carnes de Cerdo</h3>
+        <div class="galeria">
+            <div class="item-galeria" onclick="abrirModal(1)">
+                <img src="promp/pierna de cerdo.jpeg" alt="Receta 2">
+                <div class="descripcion">Pierna de cerdo</div>
+                <div class="precio-item">$450 kg</div>
+            </div>
+            <div class="item-galeria" onclick="abrirModal(2)">
+                <img src="promp/lomo de cerdo.avif" alt="Receta 3">
+                <div class="descripcion">Lomo de cerdo</div>
+                <div class="precio-item">$480 kg</div>
+            </div>
+            <div class="item-galeria" onclick="abrirModal(3)">
+                <img src="promp/costilla de cerdo.jpg" alt="Receta 4">
+                <div class="descripcion">Costilla de cerdo</div>
+                <div class="precio-item">$480 kg</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Carnes de Ave -->
+    <section class="seccion-carnes">
+        <h3>Carnes de Ave</h3>
+        <div class="galeria">
+            <div class="item-galeria" onclick="abrirModal(4)">
+                <img src="promp/pavo relleno  horneado.avif" alt="Pavo 1">
+                <div class="descripcion">Pavo relleno horneado</div>
+                <div class="precio-item">$2,700 pza</div>
+            </div>
+            <div class="item-galeria" onclick="abrirModal(5)">
+                <img src="promp/galantina.jpg" alt="Pavo 2">
+                <div class="descripcion">Pavo a la galantina</div>
+                <div class="precio-item">$3,250 pza</div>
+            </div>
+            <div class="item-galeria" onclick="abrirModal(6)">
+                <img src="promp/galiina.jpg" alt="pollo o gallina rellena">
+                <div class="descripcion">Pollo o gallina rellena</div>
+                <div class="precio-item">$980 pza</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Especialidades -->
+    <section class="seccion-carnes">
+        <h3>Especialidades</h3>
+        <div class="galeria">
+            <div class="item-galeria" onclick="abrirModal(7)">
+                <img src="promp/jamon y queso.jpg" alt="Pechugas jamón y queso">
+                <div class="descripcion">Pechugas rellenas jamón y queso</div>
+                <div class="precio-item">12 pzas. $1200 | 6 pzas. $650</div>
+            </div>
+            <div class="item-galeria" onclick="abrirModal(8)">
+                <img src="promp/brocoli y queso.jpg" alt="Pechugas brócoli y queso">
+                <div class="descripcion">Pechugas rellenas brócoli y queso</div>
+                <div class="precio-item">12 pzas. $1200 | 6 pzas. $650</div>
+            </div>
+            <div class="item-galeria" onclick="abrirModal(9)">
+                <img src="promp/bacalao.jpg" alt="Bacalao">
+                <div class="descripcion">Bacalao a la vizcaína</div>
+                <div class="precio-item">$1,100 pza</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Complementos -->
+    <section class="seccion-complementos">
+        <h3>Complementos</h3>
+        <div class="lista-complementos">
+            <div class="complemento-item">
+                <img src="promp/espagueti.png" alt="Espagueti" class="complemento-imagen">
+                <h4>Espagueti o tallarines</h4>
+                <p class="desc-complemento">A la italiana, crema, verdes, pimiento, Rojos.</p>
+                <p class="precio-complemento">$450</p>
+            </div>
+            <div class="complemento-item">
+                <img src="promp/ensalada de pollo.jpg" alt="Ensalada" class="complemento-imagen">
+                <h4>Ensalada de pollo</h4>
+                <p class="desc-complemento">Verduras a la mantequilla.</p>
+                <p class="precio-complemento">$500</p>
+            </div>
+            <div class="complemento-item">
+                <img src="promp/rollo de carne.jpg" alt="Rollo" class="complemento-imagen">
+                <h4>Rollo de carne fría</h4>
+                <p class="desc-complemento"></p>
+                <p class="precio-complemento">$450</p>
+            </div>
+            <div class="complemento-item">
+                <img src="promp/serpentina.jpg" alt="Serpentina" class="complemento-imagen">
+                <h4>Serpentina</h4>
+                <p class="desc-complemento">Rellena de jamón de pavo, queso y pimiento, bañada en salsa de pimiento rojo.</p>
+                <p class="precio-complemento">$320</p>
+            </div>
+            <div class="complemento-item">
+                <img src="promp/souflee.jpg" alt="Soufflé" class="complemento-imagen">
+                <h4>Soufflé de Papa con espinacas</h4>
+                <p class="desc-complemento"></p>
+                <p class="precio-complemento">$480</p>
+            </div>
+            <div class="complemento-item">
+                <img src="promp/sandwichon.jpg" alt="Sándwichón" class="complemento-imagen">
+                <h4>Sándwichón</h4>
+                <p class="desc-complemento">Pollo en escabeche o jamón ahumado con queso.</p>
+                <p class="precio-complemento">$500</p>
+            </div>
+            <div class="complemento-item">
+                <img src="promp/pure.jpg" alt="Puré" class="complemento-imagen">
+                <h4>Puré de papa con tocino</h4>
+                <p class="desc-complemento"></p>
+                <p class="precio-complemento">$450</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Postres -->
+    <section class="seccion-postres">
+        <h3>Postres</h3>
+        <div class="lista-postres">
+            <div class="postre-item">
+                <img src="promp/ensalada manzana.jpg" alt="Ensalada de manzana" class="postre-imagen">
+                <h4>Ensalada de manzana</h4>
+                <p class="desc-postre">Ensalada de manzana muy cremosa, con trozos de piña y topping de nuez.</p>
+                <p class="precio-postre">$650.00</p>
+            </div>
+            <div class="postre-item">
+                <img src="promp/flan napolitano.jpg" alt="Flan napolitano" class="postre-imagen">
+                <h4>Flan napolitano</h4>
+                <p class="desc-postre">Sabor caramelo, cajeta o chocolate.</p>
+                <p class="precio-postre">$500.00</p>
+            </div>
+            <div class="postre-item">
+                <img src="promp/coctel frutas.jpg" alt="Coctel de frutas" class="postre-imagen">
+                <h4>Coctel de frutas</h4>
+                <p class="desc-postre">Tradicional ensalada navideña con Durazno, piña, manzana, cereza, uvas, muy cremosa con topping de nuez. ¡El especial de la casa!</p>
+                <p class="precio-postre">$750.00</p>
+            </div>
+            <div class="postre-item">
+                <img src="promp/pastel frio carlota.jpg" alt="Pastel frío (Carlota)" class="postre-imagen">
+                <h4>Pastel frío (Carlota)</h4>
+                <p class="desc-postre">¡Simplemente delicioso! sabor durazno, fresa o chocolate</p>
+                <p class="precio-postre">$500.00</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Pedidos -->
+    <section class="seccion-pedidos">
+        <h3>Realiza tu Pedido</h3>
+        <div class="pedidos-contenedor">
+            <div class="pedido-info">
+                <h4>Contacto</h4>
+               
+                <p class="telefono">📞 993 345 8906</p>
+            
+                <p class="direccion"><strong>Calle. Lic Eduardo Alday Hdz. 114</strong></p>
+                <p class="direccion">Col. Atasta</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal para información adicional -->
+    <div id="modal" class="modal" onclick="cerrarModal(event)">
+        <div class="modal-contenido" onclick="event.stopPropagation()">
+            <span class="cerrar">&times;</span>
+            <img id="modal-img" src="" alt="">
+            <h2 id="modal-titulo"></h2>
+            <p id="modal-info"></p>
+        </div>
+    </div>
+
+    <script>
+        /* Salsas: paginación dinámica */
+        const salsasData = [
+            {img: 'promp/salsa hawaiana.jpg', titulo: 'Hawaiana', desc: 'Salsa dulce con piña.'},
+            {img: 'promp/salsa chabacano.avif', titulo: 'Chabacano', desc: 'Chabacano fresco y jugoso.'},
+            {img: 'promp/salsa adobada.avif', titulo: 'Adobada', desc: 'Adobada con especias.'},
+            {img: 'promp/salsa ciruela pasa.jpg', titulo: 'Ciruela Pasa', desc: 'Con ciruela pasa dulce.'},
+            {img: 'promp/salsa tamarindo.jpg', titulo: 'Tamarindo', desc: 'Tamarindo agridulce.'},
+            {img: 'promp/salsa blanca con especias.jpg', titulo: 'Blanca con especias', desc: 'Blanca cremosa con especias.'},
+            {img: 'promp/salsa envinada.jpg', titulo: 'Envinada', desc: 'Envinada con toque de vino.'},
+            {img: 'promp/coca cola.jpg', titulo: 'A la Coca-Cola', desc: 'A la Coca-Cola refrescante.'},
+            {img: 'promp/salsa bbq.jpg', titulo: 'BBQ', desc: 'BBQ estilo casero.'}
+        ];
+        const SALSAS_PER_PAGE = 4;
+        let salsaPage = 0; // página 0 = primeros 4
+
+        function renderSalsas() {
+            const container = document.getElementById('salsas-list');
+            // Trigger animation by removing and re-adding the class
+            container.style.animation = 'none';
+            setTimeout(() => {
+                container.style.animation = '';
+            }, 10);
+            
+            container.innerHTML = '';
+            const start = salsaPage * SALSAS_PER_PAGE;
+            const end = Math.min(start + SALSAS_PER_PAGE, salsasData.length);
+            for (let i = start; i < end; i++) {
+                const s = salsasData[i];
+                const div = document.createElement('div');
+                div.className = 'salsa-item';
+                div.innerHTML = `<img src="${s.img}" alt="${s.titulo}"><h4>${s.titulo}</h4><p class="salsa-desc">${s.desc}</p>`;
+                container.appendChild(div);
+            }
+            updateSalsaButtons();
+        }
+
+        function updateSalsaButtons() {
+            const prev = document.getElementById('prevSalsa');
+            const next = document.getElementById('nextSalsa');
+            prev.disabled = salsaPage === 0;
+            // hay siguiente si start + per_page < total
+            const start = (salsaPage + 1) * SALSAS_PER_PAGE;
+            next.disabled = start >= salsasData.length;
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            renderSalsas();
+            document.getElementById('prevSalsa').addEventListener('click', () => {
+                if (salsaPage > 0) { salsaPage--; renderSalsas(); }
+            });
+            document.getElementById('nextSalsa').addEventListener('click', () => {
+                const maxPage = Math.floor((salsasData.length - 1) / SALSAS_PER_PAGE);
+                if (salsaPage < maxPage) { salsaPage++; renderSalsas(); }
+            });
+        });
+
+        const recetas = [
+            {
+                titulo: "Pastel de pollo cubano",
+                info: "Grande 1000$. Mediano 900$."
+            },
+            {
+                titulo: "Pierna de cerdo",
+                info: "Porciones grandes, excelente para cenas. Precio por kg: 450$"
+            },
+            {
+                titulo: "Lomo de cerdo",
+                info: "Tierno y jugoso. Precio por kg: 480$"
+            },
+            {
+                titulo: "Costilla de cerdo",
+                info: "Ahumadas y suculentas. Precio por kg: 480$"
+            },
+            {
+                titulo: "Pavo relleno horneado",
+                info: "Delicioso pavo relleno, horneado a la perfección. $2,700 pza."
+            },
+            {
+                titulo: "Pavo a la galantina",
+                info: "Pavo preparado a la galantina, tierno y sabroso. $3,250 pza."
+            },
+            {
+                titulo: "Pollo o gallina rellena",
+                info: "Pollo o gallina rellena con ingredientes frescos. $980 pza"
+            },
+            {
+                titulo: "Pechugas rellenas de jamón y queso",
+                info: "Tiernas pechugas rellenas de jamón y queso. 12 pzas. $1200 | 6 pzas. $650"
+            },
+            {
+                titulo: "Pechugas rellenas de brócoli y queso",
+                info: "Pechugas rellenas de brócoli fresco y queso. 12 pzas. $1200 | 6 pzas. $650"
+            },
+            {
+                titulo: "Bacalao a la vizcaína",
+                info: "Bacalao a la vizcaína. $1,100 pza."
+            }
+        ];
+
+        function abrirModal(index) {
+            const modal = document.getElementById('modal');
+            const modalImg = document.getElementById('modal-img');
+            const modalTitulo = document.getElementById('modal-titulo');
+            const modalInfo = document.getElementById('modal-info');
+            
+            const imagenes = document.querySelectorAll('.item-galeria img');
+            modalImg.src = imagenes[index].src;
+            modalTitulo.textContent = recetas[index].titulo;
+            modalInfo.textContent = recetas[index].info;
+            
+            modal.style.display = 'block';
+        }
+
+        function cerrarModal(event) {
+            if (event && event.target.id !== 'modal') return;
+            document.getElementById('modal').style.display = 'none';
+        }
+
+        document.querySelector('.cerrar').onclick = function() {
+            document.getElementById('modal').style.display = 'none';
+        }
+
+        document.addEventListener('keydown', function(event) {
+            if (event.key === 'Escape') {
+                cerrarModal();
+            }
+        });
+    </script>
+
+    <!-- Botón flotante WhatsApp -->
+    <a href="https://wa.me/529933458906" target="_blank" class="whatsapp-btn" title="Contactar por WhatsApp">
+        <img src="promp/WhatsApp_icon.png" alt="WhatsApp" class="whatsapp-icon">
+    </a>
+</body>
+</html>
